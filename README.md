@@ -6,7 +6,7 @@
 
 Jian Sun · Wenshuai Wang · Fei Dong · Hongting Yuan
 
-[Method](#method) · [Experiments](#experiments) · [Quick Start](#quick-start) · [Repository](#repository) · [Citation](#citation)
+[Method](#method) · [Experiments](#experiments) · [Quick Start](#quick-start) · [Repository](#repository)
 
 ## Method
 
@@ -18,7 +18,7 @@ For observed data `d` and predicted data `y`, define `p = ρ(d)` and `v = ρ(y) 
 \Phi_d(y)=\frac12 v^\mathsf{T} B(p)^\dagger v,\qquad B(p)=D W(p)D^\mathsf{T}.
 ```
 
-The manuscript examines weak graph coupling, Gauss–Newton curvature and a sufficient local descent condition for prescribed waveform displacements. The objective is integrated with adjoint-state gradients and multiscale optimization in both acoustic and elastic FWI.
+QVOT accounts for weak graph coupling and supports model-space sensitivity analysis. The objective is integrated with adjoint-state gradients and multiscale optimization in both acoustic and elastic FWI.
 
 ## Experiments
 
@@ -26,12 +26,12 @@ The numerical examples compare QVOT, normalized least squares (NL₂), graph-spa
 
 | Example | Wave model | Source | Results |
 | --- | --- | --- | --- |
-| Three-layer medium | Acoustic | [Case 1](Case01_ThreeLayer/) | [Velocity fields](Paper_Presentation/figures/Fig07_Layered_velocity_fields.pdf) · [Profiles](Paper_Presentation/figures/Fig08_Three_Layer_Profiles.pdf) |
-| Circular inclusion | Elastic (P/S velocity) | [Case 2](Case02_Circle/) | [Velocity fields](Paper_Presentation/figures/Fig09_Circle_Models.pdf) · [Profiles](Paper_Presentation/figures/Fig10_Circle_Central_Sections.pdf) |
-| Square inclusion | Acoustic, with and without noise | [Case 3](Case03_SquareNoise/) | [NL₂/GSOT](Paper_Presentation/figures/Fig11_SquareNoise_NL2_GSOT.pdf) · [VUOT/QVOT](Paper_Presentation/figures/Fig12_SquareNoise_VUOT_QVOT.pdf) · [RMSE](Paper_Presentation/figures/Fig13_Square_RMSE_by_Realization.pdf) |
-| Marmousi | Acoustic | [Case 4](Case04_Marmousi/) | [Velocity fields](Paper_Presentation/figures/Fig14_Marmousi_Four_Methods.pdf) · [Profiles](Paper_Presentation/figures/Fig15_Marmousi_Fixed_Profiles.pdf) |
+| Three-layer medium | Acoustic | [Case 1](Case01_ThreeLayer/) | [Velocity fields](visualization/figures/Fig07_Layered_velocity_fields.pdf) · [Profiles](visualization/figures/Fig08_Three_Layer_Profiles.pdf) |
+| Circular inclusion | Elastic (P/S velocity) | [Case 2](Case02_Circle/) | [Velocity fields](visualization/figures/Fig09_Circle_Models.pdf) · [Profiles](visualization/figures/Fig10_Circle_Central_Sections.pdf) |
+| Square inclusion | Acoustic, with and without noise | [Case 3](Case03_SquareNoise/) | [NL₂/GSOT](visualization/figures/Fig11_SquareNoise_NL2_GSOT.pdf) · [VUOT/QVOT](visualization/figures/Fig12_SquareNoise_VUOT_QVOT.pdf) · [RMSE](visualization/figures/Fig13_Square_RMSE_by_Realization.pdf) |
+| Marmousi | Acoustic | [Case 4](Case04_Marmousi/) | [Velocity fields](visualization/figures/Fig14_Marmousi_Four_Methods.pdf) · [Profiles](visualization/figures/Fig15_Marmousi_Fixed_Profiles.pdf) |
 
-[Mechanism experiments](Mechanism_Experiments/) examine waveform time shifts, relative amplitudes and weak graph coupling. Manuscript result figures and plotting scripts are in [Paper_Presentation/](Paper_Presentation/).
+[Mechanism experiments](Mechanism_Experiments/) examine waveform time shifts, relative amplitudes and weak graph coupling. Result figures and plotting scripts are in [visualization/](visualization/).
 
 ## Quick Start
 
@@ -85,16 +85,9 @@ QVOT-FWI/
 ├── Case03_SquareNoise/
 ├── Case04_Marmousi/
 ├── Mechanism_Experiments/
-├── Paper_Presentation/
+├── visualization/
 ├── DATA_SOURCES.md
-├── References.bib
 └── run.py
 ```
 
-This repository contains source code, environment and configuration files, and manuscript figures. Numerical acquisition inputs and computed inversion archives are handled separately.
-
-## Citation
-
-Jian Sun, Wenshuai Wang, Fei Dong, and Hongting Yuan. *Quotient vector-valued optimal transport on acquisition graphs for full-waveform inversion*. Manuscript.
-
-See [References.bib](References.bib) for the associated literature and [DATA_SOURCES.md](DATA_SOURCES.md) for software and data acknowledgments.
+This repository contains source code, configurations, and result figures. Numerical acquisition inputs and inversion outputs are stored separately.

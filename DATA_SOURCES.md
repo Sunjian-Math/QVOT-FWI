@@ -10,4 +10,4 @@ The Marmousi example derives from the [SWEEP multiscale acoustic FWI notebook](h
 
 The [SWEEP upstream software license](https://github.com/DeepWave-KAUST/sweep/blob/dev/LICENSE) is MIT; see [THIRD_PARTY_SWEEP_MIT_NOTICE.txt](THIRD_PARTY_SWEEP_MIT_NOTICE.txt). The retained pocketfft license is distributed with its code. Other third-party historical source and data terms should be confirmed before external redistribution. No blanket license for the authors' code is granted in this repository.
 
-The per-case configuration files and environment records identify the numerical dependencies. The exact reference citations are in [References.bib](References.bib).
+The per-case configuration files and environment records identify the numerical dependencies.
