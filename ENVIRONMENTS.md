@@ -19,21 +19,21 @@ python -c "import torch; print(torch.__version__, torch.version.cuda, torch.cuda
 - Recorded runtime: PyTorch 2.0.1+cu117, CUDA 11.7, NumPy 1.24.1, SciPy 1.14.1, scikit-image 0.24.0, Numba 0.58.1 (compatible replay dependency).
 - Environment: [software_environment.json](Case01_ThreeLayer/config/software_environment.json) and [requirements-replay.txt](Case01_ThreeLayer/code/requirements-replay.txt). The latter lists scientific Python dependencies; install CUDA-enabled PyTorch separately.
 - Entry point: [replay.py](Case01_ThreeLayer/code/replay.py).
-- Inputs: provide the controlled acquisition archive and its matching `grid_diagnostic.npz` and `window_gate.json` in the case's `data/` directory, with the supplied [protocol](Case01_ThreeLayer/config/protocol.json) and [settings](Case01_ThreeLayer/config/methods.json).
+- Inputs: use the [original observations and matching grid, acquisition and window files](Case01_ThreeLayer/data/), with the supplied [protocol](Case01_ThreeLayer/config/protocol.json) and [settings](Case01_ThreeLayer/config/methods.json).
 
 ## 2. Elastic circular inclusion
 
 - Documented setup: PyTorch 2.6.0 with CUDA 12.6 and Deepwave 0.0.24. The elastic solver uses float64 CUDA propagation, NumPy and SciPy. A separate exact Python/NumPy/SciPy version record for this example is not included.
 - Install the compatible Deepwave version in the CUDA environment, e.g. `python -m pip install deepwave==0.0.24`. The optional C acceleration path builds its shared library with gcc and FFTW3 (`libfftw3.so.3`); the QVOT path uses Deepwave and SciPy.
 - Entry point: [run_elastic.py](Case02_Circle/code/run_elastic.py).
-- Inputs: supply the corresponding two-component `data/observations.npz` containing the observations, initial velocity model, source and receiver coordinates. The code checks the original observation identity and rebuilds the coarse starting checkpoint in the default fresh-run workflow.
+- Inputs: use the archived two-component [data/observations.npz](Case02_Circle/data/observations.npz) containing the observations, initial velocity model, source and receiver coordinates. The code checks the original observation identity and rebuilds the coarse starting checkpoint in the default fresh-run workflow.
 
 ## 3. Square inclusion with noise
 
 - Recorded runtime: Python 3.10.8, PyTorch 2.0.1+cu117, CUDA 11.7, NumPy 1.24.1, SciPy 1.14.1, scikit-image 0.24.0 and Numba 0.60.0.
 - Environment: [original_environment.txt](Case03_SquareNoise/config/original_environment.txt). This is a record of the original installation; local wheel paths must be replaced with equivalent accessible CUDA-compatible packages rather than passed directly to pip.
 - Entry point: [replay_first_hit.py](Case03_SquareNoise/code/replay_first_hit.py).
-- Inputs: for a condition in [cases.json](Case03_SquareNoise/config/cases.json), provide `data/<condition>/controlled_observations.npz` and `observation_protocol.json`, and the associated original input arrays. The [settings](Case03_SquareNoise/config/rule_and_methods.json) specify the available run configuration.
+- Inputs: for a condition in [cases.json](Case03_SquareNoise/config/cases.json), use the [archived condition inputs](Case03_SquareNoise/data/), including `controlled_observations.npz`, `observation_protocol.json` and the recorded noise arrays. The [settings](Case03_SquareNoise/config/rule_and_methods.json) specify the available run configuration.
 
 ## 4. Marmousi
 

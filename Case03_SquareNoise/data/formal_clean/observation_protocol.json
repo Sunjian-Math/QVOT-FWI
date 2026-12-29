@@ -1,0 +1,111 @@
+{
+  "case": "square_pure_noise",
+  "center_xz_m": [
+    195,
+    145
+  ],
+  "clean_sha256": {
+    "held": "b8508358a0f8a5d10fcc322016909d64effe630e655f36e373c72691d08e057b",
+    "sparse": "817ad542e2cbd3629df318e5d31d2af7a5c37c5c9e0f685af2c43f2b98631b3d",
+    "test": "56325b37a25c2351b58490cca9430297ad7f8fbbd2073da0411194ce5d1b4df1"
+  },
+  "dataset": "formal_clean",
+  "domain_m": [
+    390,
+    290
+  ],
+  "formal_role": "acceptance_only_no_tuning",
+  "gain": 1,
+  "grid_m": [
+    1.6666666666666667,
+    3.3333333333333335,
+    5
+  ],
+  "held_and_test_report_only": true,
+  "held_receivers": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "initial_velocity_m_s": 2000,
+  "noise_relative_l2": 0.0,
+  "noise_type": "additive Gaussian with exact global relative L2, independent train/validation/test streams",
+  "ratio_by_split": {
+    "held": 0.0,
+    "sparse": 0.0,
+    "test": 0.0
+  },
+  "seed": 0,
+  "seed_zero_means_clean_no_noise": true,
+  "sha256": {
+    "gain": "6c3c396ed6b5c36dcae172271f462051b1266b851e92df3deea8ac65478fd712",
+    "held": "b8508358a0f8a5d10fcc322016909d64effe630e655f36e373c72691d08e057b",
+    "initial_parameter": "13eea3591d892513cec64e6c86db52d1d8d867344f0b66169b4df3e1d1f8d546",
+    "sparse": "817ad542e2cbd3629df318e5d31d2af7a5c37c5c9e0f685af2c43f2b98631b3d",
+    "test": "56325b37a25c2351b58490cca9430297ad7f8fbbd2073da0411194ce5d1b4df1",
+    "true_ab": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "truth_parameter": "e00dedb212a27cfdc3a07ed10db8989da82f93e2f56f8a4e185368b7826b68e3"
+  },
+  "side_m": 106.34723105433095,
+  "source_delay_ms": 0,
+  "source_frequency_hz": 25,
+  "test_shots": [
+    12,
+    26
+  ],
+  "train_receivers": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+  ],
+  "train_shots": [
+    4,
+    9,
+    14,
+    19,
+    24
+  ],
+  "validation_shots": [
+    7,
+    21
+  ],
+  "velocity_m_s": [
+    2000,
+    2400
+  ]
+}

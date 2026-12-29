@@ -22,7 +22,7 @@ The GPU examples use case-specific environments:
 | Elastic circle | PyTorch 2.6.0 · CUDA 12.6 · Deepwave 0.0.24 |
 | Marmousi | PyTorch 2.6.0 · CUDA 12.6 · SWEEP |
 
-See [environment and input setup](ENVIRONMENTS.md) for each example, and [data and software notes](DATA_SOURCES.md) for provenance.
+See [original observation arrays](OBSERVATIONS.md), [environment and input setup](ENVIRONMENTS.md) for each example, and [data and software notes](DATA_SOURCES.md) for provenance.
 
 ### Run an example
 
