@@ -1,0 +1,96 @@
+{
+  "NL2": {
+    "driver_tag": "nl2",
+    "config": {
+      "normalization": "native_global"
+    },
+    "solver": {
+      "maxcor": 40,
+      "maxls": 60,
+      "scales": [
+        10,
+        15,
+        0.15,
+        0.1
+      ]
+    },
+    "stage_records": "results/NL2/{8,10,15,20,full}/summary.json",
+    "gtol": 1e-09,
+    "ftol": 1e-13,
+    "maxiter_per_band": 50,
+    "maxfun_per_band": 160
+  },
+  "GSOT": {
+    "driver_tag": "gsot",
+    "config": {
+      "norm": "global",
+      "tau": null
+    },
+    "solver": {
+      "maxcor": 40,
+      "maxls": 60,
+      "scales": [
+        10,
+        15,
+        0.15,
+        0.1
+      ]
+    },
+    "stage_records": "results/GSOT/{8,10,15,20,full}/summary.json",
+    "gtol": 1e-09,
+    "ftol": 1e-13,
+    "maxiter_per_band": 50,
+    "maxfun_per_band": 160
+  },
+  "VUOT": {
+    "driver_tag": "vuot",
+    "config": {
+      "norm": "global",
+      "mass": null,
+      "time_factor": 1,
+      "inner_tol": null
+    },
+    "solver": {
+      "maxcor": 40,
+      "maxls": 60,
+      "scales": [
+        10,
+        15,
+        0.15,
+        0.1
+      ]
+    },
+    "stage_records": "results/VUOT/{8,10,15,20,full}/summary.json",
+    "gtol": 1e-09,
+    "ftol": 1e-13,
+    "maxiter_per_band": 50,
+    "maxfun_per_band": 160
+  },
+  "QVOT": {
+    "driver_tag": "qvvw2",
+    "config": {
+      "eps": 2.4,
+      "graph_weights": [
+        0.2,
+        1.0,
+        8.0
+      ],
+      "cross_weight": 0.25
+    },
+    "solver": {
+      "maxcor": 40,
+      "maxls": 60,
+      "scales": [
+        10,
+        15,
+        0.15,
+        0.1
+      ]
+    },
+    "stage_records": "results/QVOT/{8,10,15,20,full}/summary.json",
+    "gtol": 1e-09,
+    "ftol": 1e-13,
+    "maxiter_per_band": 50,
+    "maxfun_per_band": 160
+  }
+}

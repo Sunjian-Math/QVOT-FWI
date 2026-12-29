@@ -1,0 +1,5 @@
+numpy==1.24.1
+scipy==1.14.1
+scikit-image==0.24.0
+# Compatible numba for the shared original R08 CPU-reference definitions; its version was not present in the R311 telemetry.
+numba==0.58.1

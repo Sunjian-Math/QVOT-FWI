@@ -1,0 +1,86 @@
+{
+  "case": "three-layer acoustic",
+  "methods": [
+    "NL2",
+    "GSOT",
+    "VUOT",
+    "QVOT"
+  ],
+  "stages": [
+    "8",
+    "10",
+    "15",
+    "20",
+    "full"
+  ],
+  "full_band_data_shape": [
+    1,
+    14,
+    66
+  ],
+  "comparison_grid_shape": [
+    59,
+    79
+  ],
+  "comparison_grid_dx_dz_m": [
+    5,
+    5
+  ],
+  "forward_fac": 6,
+  "observation_fac": 12,
+  "forward_grid_shape": [
+    175,
+    235
+  ],
+  "observation_grid_shape": [
+    349,
+    469
+  ],
+  "evaluator_vel_units": "m/s",
+  "true_params": [
+    80,
+    150,
+    0.4,
+    0.3
+  ],
+  "initial_params": [
+    125,
+    205,
+    0.15,
+    0.15
+  ],
+  "parameter_units": [
+    "m",
+    "m",
+    "km/s",
+    "km/s"
+  ],
+  "interface_width_m": 5.0,
+  "common_parameter_scales": [
+    10,
+    15,
+    0.15,
+    0.1
+  ],
+  "common_parameter_bounds": [
+    [
+      45,
+      135
+    ],
+    [
+      140,
+      245
+    ],
+    [
+      0.05,
+      0.6
+    ],
+    [
+      0.05,
+      0.4
+    ]
+  ],
+  "native_stop": "L-BFGS-B on scaled parameters and native loss divided by common initial native loss for this method/stage; projected gradient infinity <= 1e-9 OR relative function reduction <= 1e-13; 50 accepted/160 eval per frequency stage; no truth used.",
+  "common_scan": "601 objective/prediction evaluations before final unfiltered stage; included in recorded solver-stage subtotal",
+  "acceptance": "Each of the 20 stages passed the native stop, not the cap; stages are continued through full band."
+}

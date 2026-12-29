@@ -1,0 +1,15 @@
+{
+  "NL2": {
+    "alpha": null
+  },
+  "GSOT": {
+    "alpha": null,
+    "tau": null
+  },
+  "VUOT": {
+    "alpha": null,
+    "mass": null,
+    "inner_tol": null,
+    "audit_tol": null
+  }
+}

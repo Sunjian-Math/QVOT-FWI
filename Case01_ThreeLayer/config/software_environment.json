@@ -1,0 +1,14 @@
+{
+  "cuda": true,
+  "devices": 1,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "compute_capability": [
+    8,
+    9
+  ],
+  "cuda_version": "11.7",
+  "torch": "2.0.1+cu117",
+  "numpy": "1.24.1",
+  "scipy": "1.14.1",
+  "skimage": "0.24.0"
+}

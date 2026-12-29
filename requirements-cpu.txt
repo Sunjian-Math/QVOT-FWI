@@ -1,0 +1,10 @@
+# CPU checks and final plotting (use the case-specific frozen environment for CUDA runs)
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.8
+Pillow>=9
+PyMuPDF>=1.23
+scikit-image>=0.20
+numba>=0.57
+# PyTorch is case-specific/optional for raw CPU check; GPU builds and CUDA must follow each case README/config.
+# Original mechanism CPU run: Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0; Matplotlib 3.10.8.

@@ -1,0 +1,23 @@
+{
+  "repository": "Sunjian-Math/qvvw2-gpu-lab",
+  "run": 49863364529,
+  "job": 153653854210,
+  "artifact": 17033447429,
+  "source_commit": "c558cd2b3463ddc470ffe8b259f5e1f6a1435de3",
+  "original_freeze_library_sha256": "6ee77fb889f7b8aaacb892c59b95825d8b20fa99561310167104b0164149afab",
+  "github_artifact_sha256": "c6c0b434da31891ceadc8d862db872ed9433224b9f1754be59361c3c57ba3cfb",
+  "outer_manifest_files_verified": 90,
+  "inner_manifest_files_verified": 868,
+  "driver_sha256": "ab63000b7c268998bb617cf20245f2c9c8b2ea8e9bd513518d6f5be66479c3c5",
+  "staging": "Original ZIPs are not included; byte-identical results subset, hash-matched source assets, metrics extracted from records. GPU model: NVIDIA GeForce RTX 4090; driver 595.91.07; actual Torch + CUDA versions in software_environment.json.",
+  "legacy_input_library": "R136_R72_GPU_Input.zip",
+  "legacy_input_sha256": "3fab2fd0eaec9807b9b1a93e77668ebad4c78a7fe25461cd37e43f8e027c20a4",
+  "r08_source_file_sha": "a62819073bb47a209ab26f2119631cf0fec198f709507e7b3b77e75f380d3c90",
+  "grid_and_cpu_functions": "Verbatim selected class/kernels; import-only glue excludes unrelated experiments.",
+  "r311_original_circle_adapter_source_sha": "144bcdd76709e885ea9ebde6121b0859a1419f2e47c4571f1c8834d31d1a4e3d",
+  "circle_adapter": "qloss body unchanged; legacy circle initializations removed, only the numeric layer driver API is exposed.",
+  "qvvw2_core_origin": "base/work41/r19/package/synthetic/qvvw2/core.py",
+  "qvvw2_core_sha256": "6b5b719055d84bae8434e289d0d5612d8cab4b583abfea84c26727c01635fb4c",
+  "cross_verified_R132_batch_sha256": "a690b470c613e66b65a03b6319925ce173c4586137a056f4463f436c98b51c52",
+  "R132_gate_sha256": "4a80918f4d165a5c40972c7a6495fbd3a3908a312c0eec1a488a50fd7c65bdd1"
+}

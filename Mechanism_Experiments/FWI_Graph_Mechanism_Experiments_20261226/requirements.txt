@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.8
+Pillow>=9
+PyMuPDF>=1.23
+# CPU verification environment: numpy 2.3.5, scipy 1.17.0,
+# matplotlib 3.10.8, Pillow 13.0.0, PyMuPDF 1.26.6.

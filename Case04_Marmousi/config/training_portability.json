@@ -1,0 +1,8 @@
+{
+  "source_commit": "d8fb895f1fae18cb5868fde6f5de1dcb08d9c9b8",
+  "training_only": true,
+  "contains_truth": false,
+  "contains_heldout": false,
+  "contains_historical_reconstruction": false,
+  "requires_new_node_backend_qualification": true
+}

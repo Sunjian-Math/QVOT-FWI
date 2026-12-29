@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.npy
+*.npz
+*.so
+*.log
+*.csv
+*.tar.gz
+data/
+results/
+evidence/
+outputs/
+*-inputs/

@@ -1,0 +1,71 @@
+{
+  "depth_balance": true,
+  "depth_cap": 8.0,
+  "depth_power": 1.0,
+  "diagnostic_only": false,
+  "eps_by_stage": [
+    81.6,
+    115.2,
+    216.0
+  ],
+  "eval_per_step": 3,
+  "fixed_scale": 0.0,
+  "formal_plan": [
+    25,
+    75,
+    200
+  ],
+  "frequencies": [
+    3.0,
+    6.0,
+    12.0
+  ],
+  "local_balance": false,
+  "maxcor": 100,
+  "maxls": 20,
+  "method": "NL2",
+  "name": "nl2_formal300",
+  "objective": "global_normalized_L2",
+  "steps": [
+    25,
+    75,
+    200
+  ],
+  "unit_trial_RMS": 4.0,
+  "velocity_bounds": [
+    1000.0,
+    6000.0
+  ],
+  "weights_by_stage": [
+    [
+      0.112,
+      0.26,
+      1.4,
+      45.5625
+    ],
+    [
+      0.04,
+      0.2,
+      3.0,
+      40.5
+    ],
+    [
+      0.01625,
+      0.16,
+      6.0,
+      60.75
+    ]
+  ],
+  "historical_frequencies_Hz": [
+    3,
+    6,
+    12
+  ],
+  "historical_accepted_steps_by_frequency": [
+    25,
+    75,
+    200
+  ],
+  "formal_final_confirmation_windows": 16,
+  "formal_final_confirmation_span": 20
+}

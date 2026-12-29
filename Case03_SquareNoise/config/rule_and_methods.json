@@ -1,0 +1,74 @@
+{
+  "window": 20,
+  "sustained_overlapping_windows": 40,
+  "effective_accepted_update_span": 59,
+  "max_relative_objective_change": 2e-06,
+  "cumulative_relative_model_update": 0.0007,
+  "max_accepted_steps": 600,
+  "denominator_floor": 1e-30,
+  "model_norm": "Euclidean physical velocity only, first 4661 components",
+  "timing": "native preparation + initial objective + optimizer to first hit; excludes reporting, queue and offline package",
+  "source": "retrospectively read accepted updates from fixed 600-step original, not an actual online termination",
+  "source_committed_code": "a189d9901cf79f0176dea6850550905014bc9e62",
+  "original_formal_run": 49960018785,
+  "original_package100_sha256": "1a38943c24983283501c20d91b7db3e073ba9c888cbb35e642cb3077181db6c4",
+  "original_package600_sha256": "32d7e81b8abe733affda6400a89029a1ba686b4146740f646ec20d85ecc43308",
+  "independent_first_hit_audit": 51905105652,
+  "independent_first_hit_audit_job": 160477286496,
+  "independent_schedule_sha256": "fd7d0e8a7ee3cd762dea5f85d37e877d4eb38338528d7e9b310b79075e14baf7",
+  "stability_ladder_audit": 51904971550,
+  "stability_ladder_audit_job": 160476861984,
+  "independent_timing_audit": 51894007322,
+  "methods": {
+    "nl2": {
+      "alpha": null,
+      "normalization": "native_global"
+    },
+    "gsot": {
+      "norm": "global",
+      "tau": null,
+      "alpha": null
+    },
+    "vuot": {
+      "norm": "global",
+      "mass": null,
+      "alpha": null,
+      "time_factor": 1,
+      "inner_tol": null
+    },
+    "qvot": {
+      "alpha": 0.001,
+      "eps": 2.4,
+      "graph_weights": [
+        0.2,
+        1.0,
+        4
+      ],
+      "cross_weight": 0.125
+    }
+  },
+  "driver_identity_receipts": {
+    "nl2": {
+      "native": "f280ec3c0598b057f9517443a5a8448bf8f752f5242a74601353c48531ec7534",
+      "training_isolation_adapter": "37d4fde4697953632c3051ffb70b12121fb5f1af485001d849d94f2f6006fbfb"
+    },
+    "gsot": {
+      "native": "2bdead337d5b483bae2f0996fc382e37f5525c59b80c46b329beaa920b137f53",
+      "training_isolation_adapter": "aadbc67938c92b2370e43ae5a6b044cd2f62ac780239f904ae341109ae1f0a26"
+    },
+    "vuot": {
+      "native": "830d1427cf1dd427ffb1e1f3fc7e551bf56223a46138bc817d52df0185643883",
+      "training_isolation_adapter": "dab7599048eec84ff4533248f3736a24a158a85751ce08352993bb087fb86030"
+    },
+    "qvot": {
+      "native": "2bdead337d5b483bae2f0996fc382e37f5525c59b80c46b329beaa920b137f53",
+      "training_isolation_adapter": "bdb2b1d94e1c691f3ffd0a3bfe84a44eacdc5cf11a05719c750f829f5a436db4"
+    }
+  },
+  "ssim": {
+    "data_range_km_s": 1.1,
+    "data_range_m_s": 1100,
+    "win_size": 7,
+    "use_sample_covariance": true
+  }
+}

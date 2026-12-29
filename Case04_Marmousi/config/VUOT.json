@@ -1,0 +1,77 @@
+{
+  "common_model_regularization": "none; same as R384",
+  "depth_balance": true,
+  "depth_cap": 8.0,
+  "depth_power": 1.0,
+  "diagnostic_only": false,
+  "eps_by_stage": [
+    81.6,
+    115.2,
+    216.0
+  ],
+  "eval_per_step": 3,
+  "fixed_scale": 0.0,
+  "frequencies": [
+    3.0,
+    6.0
+  ],
+  "legacy_Q_graph_metadata_inactive": true,
+  "local_balance": false,
+  "maxcor": 100,
+  "maxls": 20,
+  "method": "VUOT",
+  "name": "vuot",
+  "native_data_parameters": {
+    "inner_tol": null,
+    "mass": null,
+    "norm": "global",
+    "time_factor": 1
+  },
+  "phase": "vuotpilot",
+  "solver": "FP64 SDMM tri_t reuse + compact_5 fallback",
+  "steps": [
+    25,
+    75
+  ],
+  "unit_trial_RMS": 4.0,
+  "velocity_bounds": [
+    1000.0,
+    6000.0
+  ],
+  "weights_by_stage": [
+    [
+      0.112,
+      0.26,
+      1.4,
+      45.5625
+    ],
+    [
+      0.04,
+      0.2,
+      3.0,
+      40.5
+    ],
+    [
+      0.01625,
+      0.16,
+      5.1,
+      72.9
+    ]
+  ],
+  "historical_frequencies_Hz": [
+    3,
+    6,
+    12
+  ],
+  "historical_accepted_steps_by_frequency": [
+    25,
+    75,
+    200
+  ],
+  "configured_phase2": 12.0,
+  "restart_at": 273,
+  "inner_cap_after_restart": 60000,
+  "inner_certificate": null,
+  "formal_final_confirmation_windows": 16,
+  "formal_final_confirmation_span": 20
+}
