@@ -1,10 +1,10 @@
 # Data and software sources
 
-The three-layer, elastic circle and square-noise examples are the authors' synthetic controlled acquisitions. The mechanism tests use controlled synthetic/native-source evaluations. No field-data experiment is claimed. Exact acquisition inputs and computed inversion archives are managed separately from this repository.
+The three-layer, elastic circle and square-noise examples are the authors' synthetic controlled acquisitions. The mechanism tests use controlled synthetic/native-source evaluations. No field-data experiment is claimed. The [original acquisition inputs](OBSERVATIONS.md) are provided in the case directories and the linked data release. Computed inversion archives are kept separately.
 
 ## Marmousi
 
-The Marmousi example derives from the [SWEEP multiscale acoustic FWI notebook](https://sweepx.deepwave.group/solver/notebooks/fwi/03_fwi_multiscale/). The [SWEEP dataset guide](https://sweepx.deepwave.group/solver/user-guide/datasets/marmousi/) attributes the model to AGL, University of Houston, CC BY 4.0. See the [model source](https://doi.org/10.5281/zenodo.23469300), [Martin, Wiley and Marfurt (2006)](https://doi.org/10.1190/1.2172306), and [Versteeg (1994)](https://doi.org/10.1190/1.1437051). The inversion uses the project-specific 25 m grid.
+The Marmousi example derives from the [SWEEP multiscale acoustic FWI notebook](https://sweepx.deepwave.group/solver/notebooks/fwi/03_fwi_multiscale/). The [SWEEP dataset guide](https://sweepx.deepwave.group/solver/user-guide/datasets/marmousi/) attributes the model to AGL, University of Houston, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [model source](https://doi.org/10.5281/zenodo.23469300), [Martin, Wiley and Marfurt (2006)](https://doi.org/10.1190/1.2172306), and [Versteeg (1994)](https://doi.org/10.1190/1.1437051). The model was sampled on the project’s 25 m grid to construct the initial/reference models and to generate the observations for the stated acquisition.
 
 ## Software
 

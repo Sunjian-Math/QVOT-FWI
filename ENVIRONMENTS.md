@@ -40,7 +40,8 @@ python -c "import torch; print(torch.__version__, torch.version.cuda, torch.cuda
 - Recorded runtime: PyTorch 2.6.0+cu126, CUDA 12.6, sweep-solver 0.3.7, sweepx 0.4.2, NumPy 1.26.4, SciPy 1.15.3 and Ninja 1.13.2. See [runtime_QVOT.txt](Case04_Marmousi/config/runtime_QVOT.txt).
 - The native launcher expects one compatible CUDA device (the original qualified backend is RTX 4090/compute capability 8.9), a matching patched native core and libstdc++ runtime (the default Linux path ends in `libstdc++.so.6.0.30`). A C++ compiler is used when the selected native path requires a compiled helper. New nodes require backend qualification; see [training_portability.json](Case04_Marmousi/config/training_portability.json).
 - Entry point: [replay.py](Case04_Marmousi/code/replay.py); [prepare_gpu_replay.py](Case04_Marmousi/code/prepare_gpu_replay.py) stages the native runtime.
-- The [model and SWEEP example sources](DATA_SOURCES.md) identify the upstream data and software. An exact native run also requires the separately stored project training-portability input archive `data/R342_Marmousi_Training_Only_Portability.tar.gz` and matching auxiliary inputs. The upstream model alone is not a substitute for the qualified runtime or the project's original acquisition.
+- Download the [original Marmousi observations and acquisition inputs](https://github.com/Sunjian-Math/QVOT-FWI/releases/download/marmousi-inputs-v1/training_only.npz) to `Case04_Marmousi/data/training_only.npz`. The separate [reference model](Case04_Marmousi/data/truth.npy) is used only for post-inversion evaluation. See [data sources and attribution](DATA_SOURCES.md).
+- The NPZ is the original input, not a GPU runtime. The historical native replay launcher additionally requires the separately stored `data/R342_Marmousi_Training_Only_Portability.tar.gz` with its matching patched native core and auxiliary runtime files.
 
 ## Launching
 
