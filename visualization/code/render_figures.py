@@ -1,6 +1,6 @@
 """Redraw the exact frozen paper data only. No inversion, optimization, refitting,
 interpolation of missing observations, or clipping of velocity arrays.
-Matplotlib source for the 2026-12-26 user layout revision."""
+Historical Matplotlib source for the 2026-12-26 layout revision. For the current consolidated square-noise paper figure, use plot_square_noise.py; the historical two-panel renderer is retained for reproducibility."""
 from pathlib import Path
 import argparse,csv,json,hashlib,re
 import numpy as np

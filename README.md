@@ -51,6 +51,12 @@ Use `--case` to choose `layer`, `circle`, `square`, or `marmousi`. For square no
 | Square inclusion with noise | [Case 3](Case03_SquareNoise/) |
 | Marmousi | [Case 4](Case04_Marmousi/) |
 
+### Square inclusion with noise
+
+![Square inclusion: four methods under clean data, 5% noise and 10% noise](visualization/figures/Fig11_SquareNoise_Comparison.png)
+
+Each noisy row shows the first realization (R1), shared by all four methods. The [RMSE comparison](visualization/figures/Fig12_Square_RMSE_by_Realization.pdf) includes clean data and all six noisy realizations. See the [paper figures](visualization/figures/) and the [plotting script](visualization/code/plot_square_noise.py).
+
 ## Software and data
 
 Third-party software and model attributions are listed in [DATA_SOURCES.md](DATA_SOURCES.md). The retained [SWEEP license notice](THIRD_PARTY_SWEEP_MIT_NOTICE.txt) applies to the corresponding third-party software.
